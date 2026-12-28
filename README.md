@@ -19,4 +19,12 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0008-string-to-integer-atoi) |
+## Array
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
