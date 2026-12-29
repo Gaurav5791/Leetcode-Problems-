@@ -19,6 +19,7 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0010-regular-expression-matching) |
 | [2942-find-words-containing-character](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2942-find-words-containing-character) |
 ## Array
 |  |
@@ -29,4 +30,12 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0010-regular-expression-matching) |
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
