@@ -48,4 +48,8 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2053-kth-distinct-string-in-an-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0461-hamming-distance](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0461-hamming-distance) |
 <!---LeetCode Topics End-->
