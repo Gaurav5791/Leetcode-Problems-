@@ -26,6 +26,7 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2942-find-words-containing-character](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2942-find-words-containing-character) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
@@ -52,4 +53,5 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 |  |
 | ------- |
 | [0461-hamming-distance](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0461-hamming-distance) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2433-find-the-original-array-of-prefix-xor) |
 <!---LeetCode Topics End-->
