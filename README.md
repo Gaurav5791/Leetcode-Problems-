@@ -57,4 +57,8 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 | [0461-hamming-distance](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0461-hamming-distance) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
