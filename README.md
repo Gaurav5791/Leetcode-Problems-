@@ -61,4 +61,12 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/1791-find-center-of-star-graph) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
