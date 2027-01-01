@@ -29,6 +29,7 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2942-find-words-containing-character](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2942-find-words-containing-character) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
@@ -69,4 +70,8 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0278-first-bad-version) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
