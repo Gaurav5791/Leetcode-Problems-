@@ -20,6 +20,7 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/0010-regular-expression-matching) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2942-find-words-containing-character](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2942-find-words-containing-character) |
 ## Array
@@ -46,6 +47,7 @@ Older solutions were imported from my LeetCode history using [glsync](https://gi
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Gaurav5791/Leetcode-Problems-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 ## Counting
